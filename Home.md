@@ -6,6 +6,7 @@ You can control it via [Egobalego at Home](https://github.com/costentz/egobalego
 
 Wiki pages are accessible from the sidebar on the right.
 
+> [!NOTE]
 > This was originally made for a livestream series, and the intended usecase is someone being the "game master" for someone else's playthrough.
 > 
 > It's not meant to maliciously control other people's games. 

@@ -10,5 +10,5 @@ Wiki pages are accessible from the sidebar on the right.
 > 
 > It's not meant to maliciously control other people's games. 
 
-> [!WARNING]
+> [!CAUTION]
 > Do not use this with unstrusted people, as it can run commands and download datapacks

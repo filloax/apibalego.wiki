@@ -8,4 +8,7 @@ Wiki pages are accessible from the sidebar on the right.
 
 > This was originally made for a livestream series, and the intended usecase is someone being the "game master" for someone else's playthrough.
 > 
-> It's not meant to maliciously control other people's games. Do not use it with unstrusted people, as it can run commands and download datapacks
+> It's not meant to maliciously control other people's games. 
+
+> [!WARNING]
+> Do not use this with unstrusted people, as it can run commands and download datapacks

@@ -5,7 +5,7 @@ The configuration file is generated at `config/apibalego.jsonc` on first launch,
 Configuration changes require a world reload to take effect unless noted otherwise. Changes made via the `/gmaster` command take effect immediately.
 
 > [!CAUTION]
-> **Note:** Only connect to trusted sources. A connected server can execute commands, load datapacks, and control mod behavior in your game
+> Only connect to trusted sources. A connected server can execute commands, load datapacks, and control mod behavior in your game
 
 ---
 

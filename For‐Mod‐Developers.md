@@ -89,7 +89,7 @@ public class MyModApibalego {
 if (isApibalegoLoaded) MyModApibalego.init();
 ```
 
-> [!INFO]
+> [!NOTE]
 > Remember Java classes are loaded only when they are referenced, not before
 
 ---

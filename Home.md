@@ -4,6 +4,8 @@ Apibalego is a Minecraft mod library that connects a server (or client) to an ex
 
 You can control it via [Egobalego at Home](https://github.com/costentz/egobalego-at-home) or an equivalent tool, see [Setup](Setup#gamemaster-web-server)
 
+Mod developers: check [For Mod Developers](For-Mod-Developers)
+
 Wiki pages are accessible from the sidebar on the right.
 
 > [!NOTE]

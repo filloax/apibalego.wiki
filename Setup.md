@@ -28,7 +28,7 @@ Apibalego needs an external web server to connect to. It reads data from a confi
 
 Configuration done in that console is what the mod reads. Refer to its own documentation for how to set up entries.
 
-See [Gamemaster Server](#Gamemaster-Server) for more details.
+See [Gamemaster Server](Gamemaster-Server) for more details.
 
 ---
 
